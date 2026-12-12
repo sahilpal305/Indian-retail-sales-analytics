@@ -40,7 +40,9 @@ All financial values are represented in Indian Rupees (₹), making the dashboar
 
 ## 📂 Project Files
 
-- 📊 [Download Excel Dashboard](./Indian_Retail_Sales_Analytics_Advanced_Project.xlsx)
+## 📂 Project Files
+
+- 📊 [Download Excel Dashboard](./Indian_Retail_Sales_Analytics_Advanced%20Project.xlsx)
 - 🖼️ [View Dashboard Preview](./Project%20dashboard.PNG)
 
 ## 🚀 Learning Outcomes
